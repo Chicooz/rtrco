@@ -1,0 +1,24 @@
+{
+  "kind": "scatman.intake-memory",
+  "version": 1,
+  "repoFullName": "chicooz/rtrco",
+  "updatedAt": "2026-02-23T23:16:49.441Z",
+  "repo": {
+    "provider": "github",
+    "repoId": "1165192225",
+    "defaultBranch": "main",
+    "initializedBy": "repo-onboarding"
+  },
+  "memory": {
+    "repoFullName": "chicooz/rtrco",
+    "lastBranch": "main",
+    "preferredFastTrackType": null,
+    "recentRunCount": 0,
+    "successfulRunCount": 0,
+    "recentEstimateCount": 0,
+    "lastRunId": null,
+    "lastRunFinishedAt": null,
+    "updatedAt": "2026-02-23T23:16:49.441Z",
+    "sessions": []
+  }
+}
